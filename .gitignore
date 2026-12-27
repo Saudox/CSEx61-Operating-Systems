@@ -1,0 +1,12 @@
+*.o
+__pycache__/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Labs/lab3/lab3_starter_code/caltrain
+Labs/lab5/lab5_starter_code/process
+Labs/lab5/lab5_starter_code/process_generator
+Labs/lab5/lab5_starter_code/scheduler
+Labs/lab5/lab5_starter_code/scheduler.log
+Labs/lab5/lab5_starter_code/metrics.txt
